@@ -1,7 +1,7 @@
 Welcome to the musee.github.io wiki!
 
 
-Zooning
+Wireframe
 
 
 ![wireframe-desktop-accueil](https://github.com/kishrrk19/musee.github.io/blob/31f3ee2618915544e0b101e6f29d004c7175d9ed/screenshot/wireframe/desktop-accueil.JPG)
@@ -15,7 +15,7 @@ Zooning
 
 
 
-Framework
+Zooning
 
 
 ![zooning-desktop-accueil](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/desktop-accueil.JPG)
