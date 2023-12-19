@@ -1,7 +1,7 @@
 Welcome to the musee.github.io wiki!
 
 
-#//**Zooning**//#
+Zooning
 
 
 ![wireframe-desktop-accueil](https://github.com/kishrrk19/musee.github.io/blob/31f3ee2618915544e0b101e6f29d004c7175d9ed/screenshot/wireframe/desktop-accueil.JPG)
@@ -13,7 +13,11 @@ Welcome to the musee.github.io wiki!
 ![wireframe-mobile-favoris](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframe/mobile-favoris.JPG)
 ![wireframe-mobile-maps](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframe/mobile-maps.JPG)
 
-//**Framework**//
+
+
+Framework
+
+
 ![zooning-desktop-accueil](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/desktop-accueil.JPG)
 ![zooning-desktop-details](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/desktop-details.JPG)
 ![zooning-desktop-favoris](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/desktop-favoris.JPG)
