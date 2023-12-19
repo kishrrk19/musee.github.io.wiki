@@ -10,3 +10,11 @@ Welcome to the musee.github.io wiki!
 ![wireframe-mobile-maps](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframe/mobile-maps.JPG)
 
 //**Framework**//
+![zooning-desktop-accueil](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/desktop-accueil.JPG)
+![zooning-desktop-details](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/desktop-details.JPG)
+![zooning-desktop-favoris](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/desktop-favoris.JPG)
+![zooning-desktop-maps](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/desktop-maps.JPG)
+![zooning-mobile-accueil](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/mobile-accueil.JPG)
+![zooning-mobile-details](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/mobile-details.JPG)
+![zooning-mobile-favoris](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/mobile-favoris.JPG)
+![zooning-mobile-maps](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/mobile-maps.JPG)
