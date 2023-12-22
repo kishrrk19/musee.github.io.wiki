@@ -16,12 +16,11 @@ Wireframes
 
 Zonings : 
 
-
-![zooning-desktop-accueil](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/desktop-accueil.JPG)
-![zooning-desktop-details](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/desktop-details.JPG)
-![zooning-desktop-favoris](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/desktop-favoris.JPG)
-![zooning-desktop-maps](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/desktop-maps.JPG)
-![zooning-mobile-accueil](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/mobile-accueil.JPG)
-![zooning-mobile-details](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/mobile-details.JPG)
-![zooning-mobile-favoris](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/mobile-favoris.JPG)
-![zooning-mobile-maps](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/mobile-maps.JPG)
+![zoning-desktop-accueil](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zonings/desktop-accueil.JPG)
+![zoning-desktop-details](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zonings/desktop-details.JPG)
+![zoning-desktop-favoris](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zonings/desktop-favoris.JPG)
+![zoning-desktop-maps](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zonings/desktop-maps.JPG)
+![zoning-mobile-accueil](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zonings/mobile-accueil.JPG)
+![zoning-mobile-details](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zonings/mobile-details.JPG)
+![zoning-mobile-favoris](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zonings/mobile-favoris.JPG)
+![zoning-mobile-maps](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zonings/mobile-maps.JPG)
