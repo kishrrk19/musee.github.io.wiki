@@ -1,21 +1,21 @@
 Welcome to the musee.github.io wiki!
 
 
-Wireframe
+Wireframes
 
 
-![wireframe-desktop-accueil](https://github.com/kishrrk19/musee.github.io/blob/31f3ee2618915544e0b101e6f29d004c7175d9ed/screenshot/wireframe/desktop-accueil.JPG)
-![wireframe-desktop-detail](https://github.com/kishrrk19/musee.github.io/blob/7d013981e48cda5c1517e76493591507bb6d546f/screenshot/wireframe/desktop-detail.JPG)
-![wireframe-desktop-favoris](https://github.com/kishrrk19/musee.github.io/blob/7d013981e48cda5c1517e76493591507bb6d546f/screenshot/wireframe/desktop-favoris.JPG)
-![wireframe-desktop-maps](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframe/desktop-maps.JPG)
-![wireframe-mobile-accueil](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframe/mobile-accueil.JPG)
-![wireframe-mobile-details](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframe/mobile-details.JPG)
-![wireframe-mobile-favoris](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframe/mobile-favoris.JPG)
-![wireframe-mobile-maps](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframe/mobile-maps.JPG)
+![wireframes-desktop-accueil](https://github.com/kishrrk19/musee.github.io/blob/31f3ee2618915544e0b101e6f29d004c7175d9ed/screenshot/wireframes/desktop-accueil.JPG)
+![wireframes-desktop-detail](https://github.com/kishrrk19/musee.github.io/blob/7d013981e48cda5c1517e76493591507bb6d546f/screenshot/wireframes/desktop-detail.JPG)
+![wireframes-desktop-favoris](https://github.com/kishrrk19/musee.github.io/blob/7d013981e48cda5c1517e76493591507bb6d546f/screenshot/wireframes/desktop-favoris.JPG)
+![wireframes-desktop-maps](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframes/desktop-maps.JPG)
+![wireframes-mobile-accueil](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframes/mobile-accueil.JPG)
+![wireframes-mobile-details](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframes/mobile-details.JPG)
+![wireframes-mobile-favoris](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframes/mobile-favoris.JPG)
+![wireframes-mobile-maps](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframes/mobile-maps.JPG)
 
 
 
-Zooning
+Zonings : 
 
 
 ![zooning-desktop-accueil](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/zooning/desktop-accueil.JPG)
