@@ -4,8 +4,9 @@ Welcome to the musee.github.io wiki!
 Wireframes
 ![wireframe-desktop-accueil](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframes/desktop-accueil.JPG)
 ![wireframes-desktop-detail](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframes/desktop-details.JPG)
-![wireframes-desktop-favoris](https://github.com/kishrrk19/musee.github.io/blob/7d013981e48cda5c1517e76493591507bb6d546f/screenshot/wireframes/desktop-favoris.JPG)
+![wireframes-desktop-favoris](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframes/desktop-favoris.JPG)
 ![wireframes-desktop-maps](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframes/desktop-maps.JPG)
+
 ![wireframes-mobile-accueil](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframes/mobile-accueil.JPG)
 ![wireframes-mobile-details](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframes/mobile-details.JPG)
 ![wireframes-mobile-favoris](https://github.com/kishrrk19/musee.github.io/blob/main/screenshot/wireframes/mobile-favoris.JPG)
